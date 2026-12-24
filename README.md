@@ -21,14 +21,23 @@ Official zero-dependency TypeScript and Node.js SDK for [Obziv](https://obziv.co
 - **Non-Blocking Async Batching**: Bounded in-memory queue with background flushing and graceful shutdown so telemetry never slows down user requests.
 - **Zero-Config Production Defaults**: Defaults to `https://ingest.obziv.com` and reads `OBZIV_API_KEY`, `OBZIV_SERVICE_NAME`, and `OBZIV_ENVIRONMENT` from environment variables.
 
+## Prerequisites: Get Your API Key
+
+Before installing, you need an Obziv project API key (`OBZIV_API_KEY`):
+
+1. Create a free account at [obziv.com/register](https://obziv.com/register) (or sign in at [obziv.com/login](https://obziv.com/login)).
+2. Create a project inside your workspace.
+3. Open **Project -> API Keys & Ingestion** and generate an API key (`obz_live_...`).
+4. Set `OBZIV_API_KEY` in your environment before starting your app.
+
 ## Installation
 
 ```bash
 # npm
 npm install obziv
 
-# Or install directly from GitHub v0.1.0 release
-npm install github:INNOVION-LABS/obziv-sdk-js#v0.1.1
+# Or install directly from GitHub v0.1.2 release
+npm install github:INNOVION-LABS/obziv-sdk-js#v0.1.2
 ```
 
 ## Quickstart (Express / Node.js)

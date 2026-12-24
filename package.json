@@ -1,6 +1,6 @@
 {
   "name": "obziv",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Official TypeScript and Node.js SDK for Obziv observability, distributed tracing, and AI monitoring",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
